@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T17:39:27.673695+00:00",
+  "checked_at": "2026-11-29T17:58:47.021754+00:00",
   "projects": [
     {
       "project": "YouMod",
@@ -31,8 +31,7 @@
       "tag": "7.5.0-2026-11-28-07-06-39",
       "mode": "ipa",
       "fallback_reason": "SideloadLabs (Catbox hosted): Incomplete download",
-      "status": "IPA listed; metadata inspected, not security audited",
-      "note": "Same version/build: AltStore may not offer Update. Check News."
+      "status": "IPA listed; metadata inspected, not security audited"
     },
     {
       "project": "LiveContainer",
