@@ -31,13 +31,13 @@
   ],
   "eeveespotify": [
     "SideloadLabs/EeveeSpotifyReincarnated",
-    461373999,
-    803626258,
-    "sha256:9cb64edb6a99deb0bbff66af08420e0db9de3bb91ca905cce35c83612fab0102",
-    133395127,
-    "2026-11-28T07:11:40Z",
+    464992911,
+    818051743,
+    "sha256:0c47b7c0baa0a0da2084f16060055879886e19acaed5e3ef6feb8b87ed5370f9",
+    133326143,
+    "2026-12-01T15:38:40Z",
     "com.spotify.client",
-    "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.0-2026-11-28-07-06-39/EeveeSpotify-9.2.2-ESR-7.5.0.ipa"
+    "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.1-2026-12-01-15-33-27/EeveeSpotify-9.2.2-ESR-7.5.1.ipa"
   ],
   "livecontainer": [
     "LiveContainer/LiveContainer",

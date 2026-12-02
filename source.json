@@ -170,10 +170,10 @@
         {
           "version": "9.2.2",
           "buildVersion": "920202587",
-          "date": "2026-11-28T07:11:41Z",
-          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.0-2026-11-28-07-06-39/EeveeSpotify-9.2.2-ESR-7.5.0.ipa",
-          "size": 133395127,
-          "localizedDescription": "Upstream release 7.5.0-2026-11-28-07-06-39. SHA-256: 9cb64edb6a99deb0bbff66af08420e0db9de3bb91ca905cce35c83612fab0102",
+          "date": "2026-12-01T15:38:41Z",
+          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.1-2026-12-01-15-33-27/EeveeSpotify-9.2.2-ESR-7.5.1.ipa",
+          "size": 133326143,
+          "localizedDescription": "Upstream release 7.5.1-2026-12-01-15-33-27. SHA-256: 0c47b7c0baa0a0da2084f16060055879886e19acaed5e3ef6feb8b87ed5370f9",
           "minOSVersion": "15.0"
         }
       ],
@@ -274,6 +274,14 @@
     }
   ],
   "news": [
+    {
+      "title": "EeveeSpotify Reincarnated: 7.5.1-2026-12-01-15-33-27",
+      "identifier": "eeveespotify-464992911",
+      "caption": "Community build indexed from estrogencat/EeveeIPA (community build). Review before installing.",
+      "date": "2026-12-01T15:38:41Z",
+      "notify": true,
+      "url": "https://github.com/estrogencat/EeveeIPA/releases/tag/7.5.1-2026-12-01-15-33-27"
+    },
     {
       "title": "EeveeSpotify Reincarnated: 7.5.0-2026-11-28-07-06-39",
       "identifier": "eeveespotify-461373999",
