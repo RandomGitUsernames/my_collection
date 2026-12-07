@@ -136,12 +136,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "9.47.2",
-          "buildVersion": "9.47.2",
-          "date": "2026-11-23T02:41:12Z",
-          "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa46/YTMusicUltimate_9.47.2_2.4.1.ipa",
-          "size": 109060371,
-          "localizedDescription": "Upstream release 9.47.2. SHA-256: dc0fbc91fc688688a6257d8bbb6aba441256b060daf76b161a814d925da92f2a",
+          "version": "9.49.2",
+          "buildVersion": "9.49.2",
+          "date": "2026-12-06T20:15:04Z",
+          "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa47/YTMusicUltimate_9.49.2_2.4.1.ipa",
+          "size": 108787405,
+          "localizedDescription": "Upstream release 9.49.2. SHA-256: f4e50a89b8e2c5a7bab6478d7928a1450c167d02d72ddf98c97df529927a9f5b",
           "minOSVersion": "17.0"
         }
       ],
@@ -274,6 +274,14 @@
     }
   ],
   "news": [
+    {
+      "title": "YTMusicUltimate: 9.49.2",
+      "identifier": "ytmusicultimate-93d5f454d1c4b4c08acdcc3d0ed67e3f91d4ee2dc550c1bcb4a87fa1dc3750ee",
+      "caption": "New build indexed from mrdrvt99. Review source and permissions before installing.",
+      "date": "2026-12-06T20:15:04Z",
+      "notify": true,
+      "url": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/ytmusic.json"
+    },
     {
       "title": "EeveeSpotify Reincarnated: 7.5.1-2026-12-01-15-33-27",
       "identifier": "eeveespotify-464992911",

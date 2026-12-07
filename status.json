@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T17:59:45.824266+00:00",
+  "checked_at": "2026-12-07T23:02:02.053543+00:00",
   "projects": [
     {
       "project": "YouMod",
@@ -20,7 +20,7 @@
       "project": "YTMusicUltimate",
       "repo": "dayanch96/YTMusicUltimate",
       "publisher": "mrdrvt99",
-      "tag": "9.47.2",
+      "tag": "9.49.2",
       "mode": "feed",
       "status": "IPA listed; metadata inspected, not security audited"
     },
