@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T01:19:37.772355+00:00",
+  "checked_at": "2026-12-14T01:07:02.070788+00:00",
   "projects": [
     {
       "project": "YouMod",
@@ -20,9 +20,8 @@
       "project": "YTMusicUltimate",
       "repo": "dayanch96/YTMusicUltimate",
       "publisher": "mrdrvt99",
-      "tag": "9.49.2",
-      "mode": "feed",
-      "status": "IPA listed; metadata inspected, not security audited"
+      "status": "Check failed: mrdrvt99: HTTP Error 404: Not Found",
+      "note": "Previous validated listing retained; may be stale. New asset not published."
     },
     {
       "project": "EeveeSpotify Reincarnated",
