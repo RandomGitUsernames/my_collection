@@ -136,12 +136,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "9.50.2",
-          "buildVersion": "9.50.2",
-          "date": "2026-12-14T00:48:02Z",
-          "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa54/YTMusicUltimate_9.50.2_2.4.1.ipa",
-          "size": 109153784,
-          "localizedDescription": "Upstream release 9.50.2. SHA-256: 3736804ac8989753e71ee3fa5e3730c63da300238cec06db30e32ff93cdfeb27",
+          "version": "9.51.1",
+          "buildVersion": "9.51.1",
+          "date": "2026-12-19T23:26:34Z",
+          "downloadURL": "https://github.com/mrdrvt99/YTMusicUltimate/releases/download/ytmu-ipa55/YTMusicUltimate_9.51.1_2.4.1.ipa",
+          "size": 110210824,
+          "localizedDescription": "Upstream release 9.51.1. SHA-256: 3a413d2f8895cb6c2b97cfcda23d6faf14a33e10b8a47152b373d0c350f98c4c",
           "minOSVersion": "17.0"
         }
       ],
@@ -274,6 +274,14 @@
     }
   ],
   "news": [
+    {
+      "title": "YTMusicUltimate: 9.51.1",
+      "identifier": "ytmusicultimate-0da0f009e3ef7275cf36b36ca0038766f1c93055040f52cdc4636c808d83c687",
+      "caption": "New build indexed from mrdrvt99. Review source and permissions before installing.",
+      "date": "2026-12-19T23:26:34Z",
+      "notify": true,
+      "url": "https://raw.githubusercontent.com/mrdrvt99/Altstore-Repository/main/ytmusic.json"
+    },
     {
       "title": "YTMusicUltimate: 9.50.2",
       "identifier": "ytmusicultimate-b6a70d1444589b5173bdcfb5bba38d29e38e4d0f712f968ceeb0066d65e4bd05",
