@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T15:20:06.131325+00:00",
+  "checked_at": "2026-12-27T16:32:06.402602+00:00",
   "projects": [
     {
       "project": "YouMod",
@@ -28,7 +28,7 @@
       "project": "EeveeSpotify Reincarnated",
       "repo": "SideloadLabs/EeveeSpotifyReincarnated",
       "publisher": "estrogencat/EeveeIPA (community build)",
-      "tag": "7.5.1-2026-12-01-15-33-27",
+      "tag": "7.5.1-2026-12-22-07-54-27",
       "mode": "ipa",
       "fallback_reason": "SideloadLabs (Catbox hosted): Invalid isoformat string: '2026-12-1'",
       "status": "IPA listed; metadata inspected, not security audited"

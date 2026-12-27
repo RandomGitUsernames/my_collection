@@ -168,12 +168,12 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "9.2.2",
-          "buildVersion": "920202587",
-          "date": "2026-12-01T15:38:41Z",
-          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.1-2026-12-01-15-33-27/EeveeSpotify-9.2.2-ESR-7.5.1.ipa",
-          "size": 133326143,
-          "localizedDescription": "Upstream release 7.5.1-2026-12-01-15-33-27. SHA-256: 0c47b7c0baa0a0da2084f16060055879886e19acaed5e3ef6feb8b87ed5370f9",
+          "version": "9.2.10",
+          "buildVersion": "921003040",
+          "date": "2026-12-22T08:05:09Z",
+          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.1-2026-12-22-07-54-27/EeveeSpotify-9.2.10-ESR-7.5.1.ipa",
+          "size": 141282488,
+          "localizedDescription": "Upstream release 7.5.1-2026-12-22-07-54-27. SHA-256: ca191371e03b8eb066b3a6fdd38fbfe6f356f565aa3eb41acc2b6601dc755b78",
           "minOSVersion": "15.0"
         }
       ],
@@ -274,6 +274,14 @@
     }
   ],
   "news": [
+    {
+      "title": "EeveeSpotify Reincarnated: 7.5.1-2026-12-22-07-54-27",
+      "identifier": "eeveespotify-492449311",
+      "caption": "Community build indexed from estrogencat/EeveeIPA (community build). Review before installing.",
+      "date": "2026-12-22T08:05:09Z",
+      "notify": true,
+      "url": "https://github.com/estrogencat/EeveeIPA/releases/tag/7.5.1-2026-12-22-07-54-27"
+    },
     {
       "title": "YTMusicUltimate: 9.51.1",
       "identifier": "ytmusicultimate-0da0f009e3ef7275cf36b36ca0038766f1c93055040f52cdc4636c808d83c687",
