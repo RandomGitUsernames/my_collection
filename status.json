@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T20:10:21.347480+00:00",
+  "checked_at": "2026-12-30T20:51:17.915803+00:00",
   "projects": [
     {
       "project": "YouMod",
@@ -27,11 +27,11 @@
     {
       "project": "EeveeSpotify Reincarnated",
       "repo": "SideloadLabs/EeveeSpotifyReincarnated",
-      "publisher": "estrogencat/EeveeIPA (community build)",
-      "tag": "7.5.1-2026-12-22-07-54-27",
-      "mode": "ipa",
-      "fallback_reason": "SideloadLabs (Catbox hosted): Invalid isoformat string: '2026-12-1'",
-      "status": "IPA listed; metadata inspected, not security audited"
+      "publisher": "SideloadLabs (Catbox hosted)",
+      "tag": "9.2.10",
+      "mode": "feed",
+      "status": "IPA listed; metadata inspected, not security audited",
+      "note": "Same version/build: AltStore may not offer Update. Check News."
     },
     {
       "project": "LiveContainer",

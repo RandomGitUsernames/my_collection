@@ -162,28 +162,41 @@
     {
       "name": "EeveeSpotify Reincarnated",
       "bundleIdentifier": "com.spotify.client",
-      "developerName": "estrogencat/EeveeIPA (community build)",
-      "localizedDescription": "Original project: https://github.com/SideloadLabs/EeveeSpotifyReincarnated. Binary provider: estrogencat/EeveeIPA (community build). Community-packaged IPA, not an original developer build. Not independently security audited.",
+      "developerName": "SideloadLabs (Catbox hosted)",
+      "localizedDescription": "Original project: https://github.com/SideloadLabs/EeveeSpotifyReincarnated. Binary provider: SideloadLabs (Catbox hosted). Not independently security audited.",
       "iconURL": "https://github.com/SideloadLabs.png",
       "category": "entertainment",
       "versions": [
         {
           "version": "9.2.10",
           "buildVersion": "921003040",
-          "date": "2026-12-22T08:05:09Z",
-          "downloadURL": "https://github.com/estrogencat/EeveeIPA/releases/download/7.5.1-2026-12-22-07-54-27/EeveeSpotify-9.2.10-ESR-7.5.1.ipa",
-          "size": 141282488,
-          "localizedDescription": "Upstream release 7.5.1-2026-12-22-07-54-27. SHA-256: ca191371e03b8eb066b3a6fdd38fbfe6f356f565aa3eb41acc2b6601dc755b78",
+          "date": "2026-12-30T00:00:00Z",
+          "downloadURL": "https://files.catbox.moe/prunov.ipa",
+          "size": 139085176,
+          "localizedDescription": "Upstream release 9.2.10. SHA-256: 85bace2a37ba4df2b70cef6bca45ce5d9f5b9bff410d4c7d9a815c5acf131aff",
           "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
         "entitlements": [
           "application-identifier",
+          "aps-environment",
+          "com.apple.developer.applesignin",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.carplay-audio",
+          "com.apple.developer.declared-age-range",
           "com.apple.developer.game-center",
+          "com.apple.developer.group-session",
+          "com.apple.developer.healthkit",
+          "com.apple.developer.healthkit.access",
+          "com.apple.developer.networking.multicast",
+          "com.apple.developer.networking.wifi-info",
+          "com.apple.developer.siri",
+          "com.apple.developer.storekit.custom-purchase-link.allowed-regions",
           "com.apple.developer.team-identifier",
+          "com.apple.developer.ubiquity-kvstore-identifier",
+          "com.apple.developer.usernotifications.communication",
           "com.apple.security.application-groups",
-          "get-task-allow",
           "keychain-access-groups"
         ],
         "privacy": {
@@ -274,6 +287,14 @@
     }
   ],
   "news": [
+    {
+      "title": "EeveeSpotify Reincarnated: 9.2.10",
+      "identifier": "eeveespotify-6e12adff9f63086677585241adc56d9bd4dfa3a714aeb5e15fae16220fed06b3",
+      "caption": "New build indexed from SideloadLabs (Catbox hosted). Review source and permissions before installing.",
+      "date": "2026-12-30T00:00:00Z",
+      "notify": true,
+      "url": "https://raw.githubusercontent.com/SideloadLabs/Eevee-Alt-Source/refs/heads/main/apps.json"
+    },
     {
       "title": "EeveeSpotify Reincarnated: 7.5.1-2026-12-22-07-54-27",
       "identifier": "eeveespotify-492449311",
